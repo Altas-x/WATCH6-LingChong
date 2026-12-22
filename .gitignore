@@ -1,0 +1,35 @@
+# DevEco Studio and local builds
+.idea/
+.hvigor/
+.ohpm/
+oh_modules/
+node_modules/
+build/
+.cache/
+local.properties
+*.iml
+*.log
+*.hap
+*.hsp
+*.app
+*.zip
+.DS_Store
+Thumbs.db
+
+# Local signing material and secrets
+.sign/
+.signing/
+signingConfigs/
+sign-config.json5
+*.cer
+*.p12
+*.pfx
+*.p7b
+*.jks
+*.keystore
+*.key
+*.pem
+*.csr
+*.crt
+.env
+.env.*
